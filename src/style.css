@@ -1195,3 +1195,13 @@ button svg { flex-shrink: 0; }
   .library-section .sort-control { display: flex; }
   .library-section .sort-control select { min-height: 30px; }
 }
+
+.full-player-tools { display: flex; align-items: center; gap: 4px; }
+.sleep-timer-dialog { width: min(370px, calc(100vw - 32px)); color: #f4f5f8; text-align: left; }
+.sleep-timer-dialog::backdrop { background: rgba(4, 6, 10, .72); backdrop-filter: blur(8px); }
+.sleep-timer-presets { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.sleep-timer-status { display: flex; align-items: center; justify-content: space-between; margin: 0 0 16px; color: var(--accent); font-size: 14px; font-variant-numeric: tabular-nums; }
+.sleep-timer-custom { display: flex; align-items: flex-end; gap: 10px; margin: 18px 0; }
+.sleep-timer-custom .form-field { flex: 1; min-width: 0; margin: 0; }
+.sleep-timer-custom .button { height: 42px; }
+.sleep-timer-track { width: 100%; }
